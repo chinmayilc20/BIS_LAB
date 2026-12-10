@@ -1,5 +1,5 @@
 BIO-INSPIRED SYSTEMS LAB RECORD (23CS5BSBIS)
-Anish Balabattuni | USN 1WN24CS039 | Dept. of CSE, B.M.S. College of Engineering
+Chinmayi L C | USN 1WN24CS078 | Dept. of CSE, B.M.S. College of Engineering
 
 Each Program_N_<topic> folder contains:
   Program_N.ipynb       Colab notebook (problem statement, code, saved output)
